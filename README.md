@@ -1,9 +1,6 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" width="100%" alt="Hi, I'm Shahd. Software engineer in the UAE, open to opportunities. I design and build local-first apps, AI that shows its sources, and interfaces that feel calm.">
-</picture>
+<img src="assets/header.svg" width="100%" alt="Hi, I'm Shahd. Software engineer in the UAE, open to opportunities. I design and build local-first apps, AI that shows its sources, and interfaces that feel calm.">
 
 <br>
 
@@ -13,9 +10,9 @@ I like software that keeps your data yours, shows its evidence, and feels good t
 
 <br>
 
-<a href="mailto:shahadalamoodii@gmail.com"><img src="https://img.shields.io/badge/Email-1F1B16?style=for-the-badge&logo=gmail&logoColor=F2B84B" alt="Email"></a>
-<a href="www.linkedin.com/in/shahd-alamoodi"><img src="https://img.shields.io/badge/LinkedIn-1F1B16?style=for-the-badge&logo=linkedin&logoColor=8FB89A" alt="LinkedIn"></a>
-<a href="https://github.com/Shahd3?tab=repositories"><img src="https://img.shields.io/badge/All_repositories-1F1B16?style=for-the-badge&logo=github&logoColor=F2A2A8" alt="All repositories"></a>
+<a href="mailto:shahadalamoodii@gmail.com"><img src="https://img.shields.io/badge/Email-F6F1E7?style=for-the-badge&logo=gmail&logoColor=E07A5F" alt="Email"></a>
+<a href="https://www.linkedin.com/in/shahd-alamoodi"><img src="https://img.shields.io/badge/LinkedIn-F6F1E7?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn"></a>
+<a href="https://github.com/Shahd3?tab=repositories"><img src="https://img.shields.io/badge/All_repositories-F6F1E7?style=for-the-badge&logo=github&logoColor=1F1B16" alt="All repositories"></a>
 
 <br><br>
 
@@ -73,7 +70,7 @@ I like software that keeps your data yours, shows its evidence, and feels good t
   <img src="assets/title-contact-light.svg" width="100%" alt="Say hello">
 </picture>
 
-<a href="mailto:your-email@example.com"><img src="https://img.shields.io/badge/Email_me-F2B84B?style=for-the-badge&logo=gmail&logoColor=1F1B16" alt="Email me"></a>
-<a href="https://www.linkedin.com/in/your-profile"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-8FB89A?style=for-the-badge&logo=linkedin&logoColor=1F1B16" alt="Connect on LinkedIn"></a>
+<a href="mailto:shahadalamoodii@gmail.com"><img src="https://img.shields.io/badge/Email_me-F2B84B?style=for-the-badge&logo=gmail&logoColor=1F1B16" alt="Email me"></a>
+<a href="https://www.linkedin.com/in/shahd-alamoodi"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-8FB89A?style=for-the-badge&logo=linkedin&logoColor=1F1B16" alt="Connect on LinkedIn"></a>
 
 </div>
