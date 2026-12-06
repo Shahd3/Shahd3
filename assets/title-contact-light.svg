@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-label="Say hello">
+<style>
+  .t{animation:up .9s cubic-bezier(.2,.7,.2,1) both}.s{animation:up .9s .15s cubic-bezier(.2,.7,.2,1) both}
+  @keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+  .sq{stroke-dasharray:260;stroke-dashoffset:260;animation:draw 5s ease-in-out infinite}
+  @keyframes draw{0%{stroke-dashoffset:260}30%,75%{stroke-dashoffset:0}100%{stroke-dashoffset:-260}}
+  .tw{animation:tw 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}.tw2{animation-delay:-1.2s}
+  @keyframes tw{0%,100%{opacity:.2;transform:scale(.6)}50%{opacity:1;transform:scale(1) rotate(45deg)}}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}.sq{stroke-dashoffset:0}}
+</style>
+<text class="t" x="600" y="62" text-anchor="middle" font-family="'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif" font-size="52" fill="#1F1B16" letter-spacing="-1">Say hello</text>
+<path class="sq" d="M490 82 C540 74 580 90 620 82 S680 76 710 84" stroke="#F2B84B" stroke-width="5" fill="none" stroke-linecap="round"/>
+<text class="s" x="600" y="124" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="19" fill="#6B6257">I'm open to new opportunities and good conversations</text>
+<path class="tw" fill="#F2B84B" transform="translate(350 40)" d="M0 -10 L2.5 -2.5 L10 0 L2.5 2.5 L0 10 L-2.5 2.5 L-10 0 L-2.5 -2.5Z"/>
+<path class="tw tw2" fill="#E07A5F" transform="translate(850 30)" d="M0 -8 L2 -2 L8 0 L2 2 L0 8 L-2 2 L-8 0 L-2 -2Z"/>
+</svg>
